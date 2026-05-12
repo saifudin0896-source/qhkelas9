@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="id" class="h-full">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembelajaran Hadis Man Salaka Tariqan</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+<script src="/_sdk/element_sdk.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+.arabic { font-family: 'Amiri', serif; direction: rtl; }
+.card-glow { box-shadow: 0 0 30px rgba(16, 185, 129, 0.1); }
+.tab-active { background: linear-gradient(135deg, #059669, #047857); color: white; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.animate-in { animation: fadeUp 0.4s ease forwards; }
+.quiz-correct { animation: pulse 0.3s ease; }
+@keyframes pulse { 50% { transform: scale(1.05); } }
+</style>
+<style>body { box-sizing: border-box; }</style>
+</head>
+<body class="h-full">
+<div id="app" class="h-full w-full bg-slate-900 overflow-auto" style="font-family: 'Nunito', sans-serif;">
+<header class="bg-gradient-to-r from-emerald-900 via-slate-900 to-teal-900 py-6 px-4 text-center border-b border-emerald-800/50">
+<h1 id="main-title" class="text-2xl md:text-3xl font-800 text-emerald-300 tracking-tight">Pembelajaran Hadis Man Salaka Tariqan</h1>
+<p class="text-slate-400 mt-1 text-sm">Tafsir Hadis — Mengenal Jalan Ilmu & Surga</p>
+</header>
+<nav class="flex justify-center gap-2 p-4 flex-wrap" role="tablist"><button onclick="switchTab('hadis-asl')" id="tab-hadis-asl" class="tab-btn tab-active px-4 py-2 rounded-full text-sm font-600 transition-all" role="tab">Asli Hadis</button> <button onclick="switchTab('syarah')" id="tab-syarah" class="tab-btn bg-slate-800 text-slate-300 px-4 py-2 rounded-full text-sm font-600 transition-all hover:bg-slate-700" role="tab">Syarah & Penjelasan</button> <button onclick="switchTab('faedah')" id="tab-faedah" class="tab-btn bg-slate-800 text-slate-300 px-4 py-2 rounded-full text-sm font-600 transition-all hover:bg-slate-700" role="tab">Faidah Penting</button> <button onclick="switchTab('quiz')" id="tab-quiz" class="tab-btn bg-slate-800 text-slate-300 px-4 py-2 rounded-full text-sm font-600 transition-all hover:bg-slate-700" role="tab">🎯 Latihan</button>
+</nav>
+<main class="max-w-4xl mx-auto px-4 pb-10"><!-- Hadis Asli -->
+<section id="content-hadis-asl" class="animate-in space-y-6">
+<div class="bg-slate-800/80 rounded-2xl p-6 card-glow border border-emerald-900/30">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-emerald-600/20 flex items-center justify-center"><i data-lucide="book-open" class="text-emerald-400 w-5 h-5"></i>
+</div>
+<h2 class="text-xl font-700 text-white">Hadis Asli</h2>
+</div>
+<div class="space-y-6 text-slate-300 text-sm leading-relaxed">
+<div class="bg-slate-900 rounded-xl p-6 border border-emerald-800/30">
+<p class="text-emerald-400 font-700 mb-3">Hadis Shahih (Riwayat Abu Dawud, At-Tirmidzi, Ibnu Majah):</p>
+<div class="bg-slate-800 rounded-lg p-4 text-center mb-4">
+<p class="arabic text-xl text-amber-300 mb-3 leading-relaxed">مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَىٰ الْجَنَّةِ</p>
+<p class="text-xs text-slate-400 mt-2">رواه أبو داود (3641)، والترمذي (2646)، وابن ماجه (223)</p>
+</div>
+<div class="bg-emerald-900/20 border border-emerald-800/40 rounded-xl p-4">
+<p class="text-emerald-300 font-600 mb-2">Terjemahan:</p>
+<p class="text-slate-200">"Barangsiapa yang menempuh jalan untuk mencari ilmu, maka Allah akan memudahkan baginya jalan menuju surga."</p>
+</div>
+</div>
+<div class="bg-slate-900 rounded-xl p-4">
+<p class="text-slate-300 font-600 mb-3">📋 Informasi Hadis:</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+<div class="bg-slate-800 rounded-lg p-3">
+<p class="text-amber-300 font-600 text-sm mb-1">Dari:</p>
+<p class="text-slate-200 text-xs">Abi Hurairah<br>
+رضي الله عنه</p>
+</div>
+<div class="bg-slate-800 rounded-lg p-3">
+<p class="text-amber-300 font-600 text-sm mb-1">Gradenya:</p>
+<p class="text-slate-200 text-xs">Sahih<br>
+(Autentik/Valid)</p>
+</div>
+<div class="bg-slate-800 rounded-lg p-3">
+<p class="text-amber-300 font-600 text-sm mb-1">Tema:</p>
+<p class="text-slate-200 text-xs">Keutamaan Ilmu<br>
+& Surga</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section><!-- Syarah dan Penjelasan -->
+<section id="content-syarah" class="animate-in space-y-6 hidden">
+<div class="bg-slate-800/80 rounded-2xl p-6 card-glow border border-teal-900/30">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-teal-600/20 flex items-center justify-center"><i data-lucide="layers" class="text-teal-400 w-5 h-5"></i>
+</div>
+<h2 class="text-xl font-700 text-white">Syarah & Penjelasan</h2>
+</div>
+<div class="space-y-4 text-slate-300 text-sm leading-relaxed">
+<div class="bg-teal-900/20 border border-teal-800/40 rounded-xl p-4">
+<p class="text-teal-300 font-700 mb-3">📖 Penjabaran Hadis:</p>
+<div class="space-y-3">
+<div class="bg-slate-900 rounded-lg p-3">
+<p class="arabic text-teal-400 font-600 text-sm mb-1">مَنْ سَلَكَ طَرِيقًا</p>
+<p class="text-xs text-slate-400">"Barangsiapa yang menempuh jalan" — Orang yang dengan sengaja dan konsisten berusaha mencapai suatu tujuan</p>
+</div>
+<div class="bg-slate-900 rounded-lg p-3">
+<p class="arabic text-teal-400 font-600 text-sm mb-1">يَلْتَمِسُ فِيهِ عِلْمًا</p>
+<p class="text-xs text-slate-400">"Mencari ilmu di dalamnya" — Ilmu yang dimaksud adalah ilmu agama (Al-Qur'an, Sunnah, Fiqh, Hadis, Aqidah)</p>
+</div>
+<div class="bg-slate-900 rounded-lg p-3">
+<p class="arabic text-teal-400 font-600 text-sm mb-1">سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَىٰ الْجَنَّةِ</p>
+<p class="text-xs text-slate-400">"Allah memudahkan baginya jalan menuju surga" — Sebagai imbalan dari upayanya mencari ilmu yang tulus karena Allah</p>
+</div>
+</div>
+</div>
+<div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+<p class="text-white font-700 mb-3">🔍 Makna & Hikmah:</p>
+<ul class="space-y-2 text-xs text-slate-300">
+<li class="flex gap-2"><span class="text-teal-400">•</span> <span><strong>Jalan Ilmu adalah Jalan Surga:</strong> Mencari ilmu bukan hanya untuk dunia, tetapi investasi akhirat</span></li>
+<li class="flex gap-2"><span class="text-teal-400">•</span> <span><strong>Janji Allah:</strong> Siapa yang konsisten mencari ilmu, Allah akan memberikan kemudahan</span></li>
+<li class="flex gap-2"><span class="text-teal-400">•</span> <span><strong>Ilmu sebagai Ibadah:</strong> Setiap usaha menuntut ilmu bernilai ibadah jika niatnya karena Allah</span></li>
+<li class="flex gap-2"><span class="text-teal-400">•</span> <span><strong>Kemudahan Dunia & Akhirat:</strong> Allah memudahkan jalan pembelajaran dan kesuksesan akhirat</span></li>
+</ul>
+</div>
+<div class="bg-teal-900/20 border border-teal-800/40 rounded-xl p-4">
+<p class="text-teal-300 font-600 mb-2">💡 Catatan Penting:</p>
+<p class="text-xs text-slate-300">"Ilmu" dalam hadis ini bukan hanya ilmu duniawi biasa, tetapi ilmu yang membawa kepada takwa dan dekat kepada Allah. Itulah mengapa hasilnya adalah jalan menuju surga.</p>
+</div>
+</div>
+</div>
+</section><!-- Faidah Penting -->
+<section id="content-faedah" class="animate-in space-y-6 hidden">
+<div class="bg-slate-800/80 rounded-2xl p-6 card-glow border border-violet-900/30">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-violet-600/20 flex items-center justify-center"><i data-lucide="lightbulb" class="text-violet-400 w-5 h-5"></i>
+</div>
+<h2 class="text-xl font-700 text-white">Faidah Penting</h2>
+</div>
+<div class="space-y-4">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-slate-900 rounded-xl p-4 border border-violet-800/30">
+<h3 class="text-violet-400 font-700 mb-2">✨ Keutamaan Ilmu</h3>
+<ul class="text-xs text-slate-300 space-y-1">
+<li>• Jalan langsung menuju surga</li>
+<li>• Mendapat kemudahan dari Allah</li>
+<li>• Cahaya dalam kehidupan</li>
+<li>• Warisan para Nabi</li>
+</ul>
+</div>
+<div class="bg-slate-900 rounded-xl p-4 border border-rose-800/30">
+<h3 class="text-rose-400 font-700 mb-2">🎯 Syarat Niat yang Benar</h3>
+<ul class="text-xs text-slate-300 space-y-1">
+<li>• Niat karena Allah, bukan dunia</li>
+<li>• Mencari ridha Allah</li>
+<li>• Ikhlas dalam usaha</li>
+<li>• Konsisten dan tekun</li>
+</ul>
+</div>
+<div class="bg-slate-900 rounded-xl p-4 border border-emerald-800/30">
+<h3 class="text-emerald-400 font-700 mb-2">📚 Jenis-Jenis Ilmu</h3>
+<ul class="text-xs text-slate-300 space-y-1">
+<li>• Ilmu Al-Qur'an & Tafsir</li>
+<li>• Ilmu Hadis & Takhrij</li>
+<li>• Ilmu Fiqih & Usul</li>
+<li>• Ilmu Aqidah & Tauhid</li>
+</ul>
+</div>
+<div class="bg-slate-900 rounded-xl p-4 border border-amber-800/30">
+<h3 class="text-amber-400 font-700 mb-2">🌟 Aplikasi Praktis</h3>
+<ul class="text-xs text-slate-300 space-y-1">
+<li>• Belajar konsisten & teratur</li>
+<li>• Mengajarkan pada orang lain</li>
+<li>• Mengamalkan ilmu yang dipelajari</li>
+<li>• Merendah & hormat kepada guru</li>
+</ul>
+</div>
+</div>
+<div class="bg-violet-900/20 border border-violet-800/40 rounded-xl p-4">
+<p class="text-violet-300 font-600 mb-2">📌 Kunci Utama:</p>
+<p class="text-sm text-slate-300">Kombinasi antara <strong>niat yang tulus</strong>, <strong>usaha yang konsisten</strong>, dan <strong>pengamalan ilmu</strong> adalah kunci kesuksesan mendapatkan jalan ke surga melalui ilmu.</p>
+</div>
+</div>
+</div>
+</section><!-- Quiz -->
+<section id="content-quiz" class="animate-in space-y-6 hidden">
+<div class="bg-slate-800/80 rounded-2xl p-6 card-glow border border-amber-900/30">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-amber-600/20 flex items-center justify-center"><i data-lucide="target" class="text-amber-400 w-5 h-5"></i>
+</div>
+<h2 class="text-xl font-700 text-white">Latihan Interaktif</h2>
+</div>
+<div id="quiz-area"></div>
+</div>
+</section>
+</main>
+</div>
+<script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+<script>
+const defaultConfig = {
+app_title: 'Pembelajaran Hadis Man Salaka Tariqan'
+};
+
+window.elementSdk.init({
+defaultConfig,
+onConfigChange: async (config) => {
+const title = config.app_title || defaultConfig.app_title;
+document.getElementById('main-title').textContent = title;
+},
+mapToCapabilities: (config) => ({
+recolorables: [],
+borderables: [],
+fontEditable: undefined,
+fontSizeable: undefined
+}),
+mapToEditPanelValues: (config) => new Map([
+['app_title', config.app_title || defaultConfig.app_title]
+])
+});
+
+function switchTab(tab) {
+document.querySelectorAll('[id^="content-"]').forEach(el => el.classList.add('hidden'));
+document.querySelectorAll('.tab-btn').forEach(btn => {
+btn.className = 'tab-btn bg-slate-800 text-slate-300 px-4 py-2 rounded-full text-sm font-600 transition-all hover:bg-slate-700';
+});
+document.getElementById('content-' + tab).classList.remove('hidden');
+document.getElementById('tab-' + tab).className = 'tab-btn tab-active px-4 py-2 rounded-full text-sm font-600 transition-all';
+if (tab === 'quiz') renderQuiz();
+}
+
+const questions = [
+{ q: 'Siapa yang meriwayatkan hadis "Man Salaka Tariqan"?', opts: ['Abi Hurairah', 'Aisyah', 'Ali bin Abi Thalib'], ans: 0 },
+{ q: 'Apa yang dimaksud dengan "yaltamisu fihi ilman"?', opts: ['Menulis ilmu', 'Mencari ilmu', 'Menjual ilmu'], ans: 1 },
+{ q: 'Apa janji Allah bagi yang mencari ilmu menurut hadis ini?', opts: ['Kaya raya', 'Dipermudah jalan ke surga', 'Panjang umur'], ans: 1 },
+{ q: 'Gradenya hadis ini adalah?', opts: ['Dha'if', 'Hasan', 'Sahih'], ans: 2 },
+{ q: 'Ilmu apakah yang paling utama menurut hadis?', opts: ['Ilmu duniawi', 'Ilmu agama', 'Ilmu pengetahuan umum'], ans: 1 },
+{ q: 'Syarat apa yang paling penting untuk mendapatkan hasil dari hadis ini?', opts: ['Niat yang tulus karena Allah', 'Menghafal banyak hadis', 'Kaya untuk membeli buku'], ans: 0 },
+{ q: 'Kitab hadis mana yang meriwayatkan hadis ini?', opts: ['Sahih Bukhari', 'Sunan Abu Dawud', 'Jami' At-Tirmidzi'], ans: 1 },
+{ q: 'Jalan ke surga dalam hadis ini adalah melalui...?', opts: ['Ibadah mahal', 'Mencari ilmu agama', 'Berdoa saja'], ans: 1 },
+];
+
+let currentQ = 0, score = 0, answered = false;
+
+function renderQuiz() {
+const area = document.getElementById('quiz-area');
+if (currentQ >= questions.length) {
+area.innerHTML = &lt;div class="text-center py-8 animate-in"&gt; &lt;p class="text-4xl mb-4"&gt;🎉&lt;/p&gt; &lt;p class="text-2xl font-700 text-white mb-2"&gt;Selesai!&lt;/p&gt; &lt;p class="text-slate-300"&gt;Skor: &lt;span class="text-amber-400 font-700"&gt;${score}/${questions.length}&lt;/span&gt;&lt;/p&gt; &lt;button onclick="currentQ=0;score=0;renderQuiz()" class="mt-4 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full text-sm font-600 transition-all"&gt;Ulangi&lt;/button&gt; &lt;/div>;
+return;
+}
+const q = questions[currentQ];
+answered = false;
+area.innerHTML = &lt;div class="animate-in"&gt; &lt;div class="flex justify-between items-center mb-4"&gt; &lt;span class="text-xs text-slate-500"&gt;Soal ${currentQ+1}/${questions.length}&lt;/span&gt; &lt;span class="text-xs text-amber-400"&gt;Skor: ${score}</span>
+</div>
+<p class="text-white font-600 mb-4">${q.q}&lt;/p&gt; &lt;div class="space-y-2" id="opts"&gt; ${q.opts.map((o, i) => <button onclick="checkAnswer(${i})" id="opt-{o}</button>).join('')} &lt;/div&gt; &lt;button id="next-btn" onclick="currentQ++;renderQuiz()" class="hidden mt-4 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full text-sm font-600 transition-all"&gt;Selanjutnya →&lt;/button&gt; &lt;/div>;
+}
+
+function checkAnswer(idx) {
+if (answered) return;
+answered = true;
+const correct = questions[currentQ].ans;
+const el = document.getElementById('opt-' + idx);
+const correctEl = document.getElementById('opt-' + correct);
+if (idx === correct) {
+score++;
+el.className = 'w-full text-left bg-emerald-700 border border-emerald-500 rounded-xl px-4 py-3 text-sm text-white transition-all quiz-correct';
+} else {
+el.className = 'w-full text-left bg-red-900/60 border border-red-600 rounded-xl px-4 py-3 text-sm text-red-200 transition-all';
+correctEl.className = 'w-full text-left bg-emerald-700 border border-emerald-500 rounded-xl px-4 py-3 text-sm text-white transition-all';
+}
+document.getElementById('next-btn').classList.remove('hidden');
+}
+
+lucide.createIcons();
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CFparams={r:'9f847b0510213e4f',t:'MTc3ODIwMTUzNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="id" class="h-full">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembelajaran Al-Mujadilah Ayat 11</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+<script src="/_sdk/element_sdk.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+.tab-active { background: linear-gradient(135deg, #0d9488, #065f46); color: white; }
+.tab-inactive { background: #f0fdfa; color: #0f766e; }
+.card-glow { box-shadow: 0 4px 24px rgba(13, 148, 136, 0.12); }
+.arabic-text { font-family: 'Amiri', serif; direction: rtl; line-height: 2.2; }
+.fade-in { animation: fadeIn 0.4s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pulse-dot { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+.pulse-dot { animation: pulse-dot 2s infinite; }
+.quiz-option:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(13,148,136,0.15); }
+.quiz-option { transition: all 0.2s ease; }
+.progress-bar { transition: width 0.5s ease; }
+</style>
+<style>body { box-sizing: border-box; }</style>
+<script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+</head>
+<body class="h-full">
+<div id="app" class="h-full w-full overflow-auto" style="background: linear-gradient(160deg, #f0fdfa 0%, #ccfbf1 40%, #e0f2fe 100%); font-family: 'Nunito', sans-serif;"><!-- Header -->
+<header class="text-center pt-8 pb-4 px-4">
+<div class="inline-flex items-center gap-2 bg-white/70 backdrop-blur px-4 py-2 rounded-full mb-3 shadow-sm"><span class="w-2 h-2 rounded-full bg-teal-500 pulse-dot inline-block"></span> <span class="text-xs font-semibold text-teal-700 tracking-wide uppercase">Pembelajaran Interaktif</span>
+</div>
+<h1 id="main-title" class="text-2xl md:text-3xl font-extrabold text-gray-800 mb-1">Surah Al-Mujadilah Ayat 11</h1>
+<p id="subtitle" class="text-sm text-teal-700 font-medium">Keutamaan Ilmu & Derajat Orang Beriman</p>
+</header><!-- Tabs -->
+<nav class="flex justify-center gap-2 px-4 mb-6 flex-wrap"><button onclick="showTab('ayat')" id="tab-ayat" class="tab-active px-4 py-2 rounded-full text-sm font-bold transition-all"> 📖 Ayat </button> <button onclick="showTab('tafsir')" id="tab-tafsir" class="tab-inactive px-4 py-2 rounded-full text-sm font-bold transition-all"> 💡 Tafsir </button> <button onclick="showTab('hikmah')" id="tab-hikmah" class="tab-inactive px-4 py-2 rounded-full text-sm font-bold transition-all"> 🌟 Hikmah </button> <button onclick="showTab('quiz')" id="tab-quiz" class="tab-inactive px-4 py-2 rounded-full text-sm font-bold transition-all"> 🧠 Kuis </button>
+</nav><!-- Content Sections -->
+<main class="px-4 pb-12 max-w-2xl mx-auto"><!-- Ayat Section -->
+<section id="section-ayat" class="fade-in">
+<div class="bg-white rounded-2xl p-6 card-glow mb-4">
+<h2 class="text-lg font-bold text-gray-800 mb-4 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5 text-teal-600"></i> Teks Ayat</h2>
+<div class="arabic-text text-2xl md:text-3xl text-gray-800 bg-teal-50 rounded-xl p-5 mb-4 text-center leading-loose">
+يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قِيلَ لَكُمْ تَفَسَّحُوا۟ فِى ٱلْمَجَـٰلِسِ فَٱفْسَحُوا۟ يَفْسَحِ ٱللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ ٱنشُزُوا۟ فَٱنشُزُوا۟ يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ دَرَجَـٰتٍ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ
+</div>
+</div>
+<div class="bg-white rounded-2xl p-6 card-glow mb-4">
+<h3 class="font-bold text-gray-800 mb-2 flex items-center gap-2"><i data-lucide="languages" class="w-4 h-4 text-teal-600"></i> Terjemahan</h3>
+<p class="text-gray-700 leading-relaxed text-sm">"Wahai orang-orang yang beriman! Apabila dikatakan kepadamu, <strong>'Berilah kelapangan di dalam majelis-majelis,'</strong> maka lapangkanlah, niscaya Allah akan memberi kelapangan untukmu. Dan apabila dikatakan, <strong>'Berdirilah kamu,'</strong> maka berdirilah, niscaya Allah akan mengangkat (derajat) orang-orang yang beriman di antaramu dan orang-orang yang diberi ilmu beberapa derajat. Dan Allah Mahateliti apa yang kamu kerjakan."</p>
+</div>
+<div class="bg-white rounded-2xl p-6 card-glow">
+<h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2"><i data-lucide="mic" class="w-4 h-4 text-teal-600"></i> Asbabun Nuzul</h3>
+<p class="text-gray-700 leading-relaxed text-sm">Ayat ini turun berkaitan dengan majelis Rasulullah ﷺ. Ketika para sahabat yang hadir di majelis enggan memberikan tempat duduk kepada sahabat lain yang baru datang, terutama para sahabat Badr dan Uhud, maka Allah menurunkan ayat ini sebagai perintah untuk saling memberi kelapangan dalam majelis ilmu.</p>
+</div>
+</section><!-- Tafsir Section -->
+<section id="section-tafsir" class="fade-in hidden">
+<div class="bg-white rounded-2xl p-6 card-glow mb-4">
+<h2 class="text-lg font-bold text-gray-800 mb-4 flex items-center gap-2"><i data-lucide="lightbulb" class="w-5 h-5 text-amber-500"></i> Tafsir Ringkas</h2>
+<div class="space-y-4">
+<div class="border-l-4 border-teal-400 pl-4">
+<h4 class="font-bold text-teal-800 text-sm">1. Perintah Melapangkan Majelis</h4>
+<p class="text-gray-700 text-sm mt-1">Allah memerintahkan orang beriman untuk memberi kelapangan bagi saudara seiman yang ingin duduk dalam majelis ilmu. Ini menunjukkan pentingnya sikap dermawan dan tidak egois.</p>
+</div>
+<div class="border-l-4 border-emerald-400 pl-4">
+<h4 class="font-bold text-emerald-800 text-sm">2. Balasan Allah</h4>
+<p class="text-gray-700 text-sm mt-1">Siapa yang melapangkan bagi orang lain, Allah akan melapangkan untuknya — baik di dunia berupa rezeki dan kemudahan, maupun di akhirat berupa rahmat dan surga.</p>
+</div>
+<div class="border-l-4 border-sky-400 pl-4">
+<h4 class="font-bold text-sky-800 text-sm">3. Derajat Orang Berilmu</h4>
+<p class="text-gray-700 text-sm mt-1">Allah mengangkat derajat orang beriman dan berilmu. Iman tanpa ilmu belum sempurna, dan ilmu tanpa iman tidak bermanfaat. Keduanya harus berjalan beriringan.</p>
+</div>
+<div class="border-l-4 border-violet-400 pl-4">
+<h4 class="font-bold text-violet-800 text-sm">4. Allah Maha Mengetahui</h4>
+<p class="text-gray-700 text-sm mt-1">Penutup ayat mengingatkan bahwa Allah Mahateliti terhadap segala amal perbuatan, sehingga manusia harus ikhlas dalam berilmu dan beramal.</p>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-teal-600 to-emerald-700 rounded-2xl p-6 text-white">
+<h3 class="font-bold mb-2 flex items-center gap-2"><i data-lucide="quote" class="w-4 h-4"></i> Kata Ulama</h3>
+<blockquote class="italic text-teal-50 text-sm leading-relaxed">
+"Ilmu itu lebih utama dari harta. Karena ilmu menjaga pemiliknya, sedangkan harta harus dijaga oleh pemiliknya."
+</blockquote>
+<p class="text-teal-200 text-xs mt-2 text-right">— Ali bin Abi Thalib radhiyallahu 'anhu</p>
+</div>
+</section><!-- Hikmah Section -->
+<section id="section-hikmah" class="fade-in hidden">
+<div class="bg-white rounded-2xl p-6 card-glow mb-4">
+<h2 class="text-lg font-bold text-gray-800 mb-4 flex items-center gap-2"><i data-lucide="sparkles" class="w-5 h-5 text-amber-500"></i> Hikmah & Pelajaran</h2>
+<div class="grid gap-3">
+<div class="flex gap-3 items-start bg-teal-50 rounded-xl p-4"><span class="text-2xl">📚</span>
+<div>
+<h4 class="font-bold text-gray-800 text-sm">Menuntut Ilmu adalah Kewajiban</h4>
+<p class="text-gray-600 text-xs mt-1">Allah mengangkat derajat orang berilmu, menunjukkan bahwa menuntut ilmu adalah jalan menuju kemuliaan.</p>
+</div>
+</div>
+<div class="flex gap-3 items-start bg-amber-50 rounded-xl p-4"><span class="text-2xl">🤝</span>
+<div>
+<h4 class="font-bold text-gray-800 text-sm">Adab dalam Majelis</h4>
+<p class="text-gray-600 text-xs mt-1">Saling menghormati dan memberi kelapangan dalam majelis ilmu merupakan cerminan akhlak mulia.</p>
+</div>
+</div>
+<div class="flex gap-3 items-start bg-sky-50 rounded-xl p-4"><span class="text-2xl">⬆️</span>
+<div>
+<h4 class="font-bold text-gray-800 text-sm">Iman + Ilmu = Derajat Tinggi</h4>
+<p class="text-gray-600 text-xs mt-1">Kombinasi iman dan ilmu adalah kunci untuk diangkat derajatnya oleh Allah SWT.</p>
+</div>
+</div>
+<div class="flex gap-3 items-start bg-violet-50 rounded-xl p-4"><span class="text-2xl">👁️</span>
+<div>
+<h4 class="font-bold text-gray-800 text-sm">Allah Maha Mengawasi</h4>
+<p class="text-gray-600 text-xs mt-1">Setiap amal kita diketahui Allah, maka jadikanlah niat menuntut ilmu karena Allah semata.</p>
+</div>
+</div>
+<div class="flex gap-3 items-start bg-rose-50 rounded-xl p-4"><span class="text-2xl">💎</span>
+<div>
+<h4 class="font-bold text-gray-800 text-sm">Kelapangan dari Allah</h4>
+<p class="text-gray-600 text-xs mt-1">Siapa yang melapangkan urusan orang lain, Allah akan melapangkan urusannya di dunia dan akhirat.</p>
+</div>
+</div>
+</div>
+</div>
+</section><!-- Quiz Section -->
+<section id="section-quiz" class="fade-in hidden">
+<div class="bg-white rounded-2xl p-6 card-glow">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-lg font-bold text-gray-800 flex items-center gap-2"><i data-lucide="brain" class="w-5 h-5 text-purple-500"></i> Kuis Interaktif</h2><span id="quiz-score" class="text-sm font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">Skor: 0/5</span>
+</div><!-- Progress -->
+<div class="w-full bg-gray-100 rounded-full h-2 mb-5">
+<div id="quiz-progress" class="progress-bar bg-gradient-to-r from-teal-400 to-emerald-500 h-2 rounded-full" style="width: 20%"></div>
+</div>
+<div id="quiz-container"></div>
+<div id="quiz-result" class="hidden text-center py-8">
+<div id="result-icon" class="text-5xl mb-3"></div>
+<h3 id="result-text" class="text-xl font-bold text-gray-800 mb-2"></h3>
+<p id="result-detail" class="text-sm text-gray-600 mb-4"></p><button onclick="resetQuiz()" class="bg-gradient-to-r from-teal-500 to-emerald-600 text-white px-6 py-2 rounded-full font-bold text-sm hover:shadow-lg transition-all"> Ulangi Kuis </button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<script>
+// Quiz data
+const questions = [
+{
+q: "Surah Al-Mujadilah ayat 11 berbicara tentang keutamaan...",
+options: ["Harta dan kekayaan", "Iman dan ilmu", "Kekuasaan dan jabatan", "Keturunan dan nasab"],
+answer: 1
+},
+{
+q: "Apa yang diperintahkan ketika diminta melapangkan majelis?",
+options: ["Menolak dengan sopan", "Melapangkan tempat duduk", "Pergi meninggalkan majelis", "Diam saja"],
+answer: 1
+},
+{
+q: "Siapa yang diangkat derajatnya oleh Allah menurut ayat ini?",
+options: ["Orang kaya", "Orang beriman dan berilmu", "Pemimpin negara", "Orang tua"],
+answer: 1
+},
+{
+q: "Apa balasan bagi yang melapangkan majelis?",
+options: ["Diberi harta melimpah", "Allah melapangkan untuknya", "Diberi kekuasaan", "Diberi umur panjang"],
+answer: 1
+},
+{
+q: "Penutup ayat ini menyebutkan bahwa Allah bersifat...",
+options: ["Maha Pengampun", "Maha Teliti (Khabir)", "Maha Penyayang", "Maha Kuasa"],
+answer: 1
+}
+];
+
+let currentQ = 0, score = 0, answered = false;
+
+function renderQuiz() {
+if (currentQ >= questions.length) { showResult(); return; }
+const q = questions[currentQ];
+const container = document.getElementById('quiz-container');
+container.innerHTML = &lt;p class="font-bold text-gray-800 mb-4 text-sm"&gt;${currentQ + 1}. ${q.q}&lt;/p&gt; &lt;div class="grid gap-2"&gt; ${q.options.map((opt, i) => &lt;button onclick="selectAnswer(${i})" id="opt-{String.fromCharCode(65+i)}</span>
+latex
+{opt} &lt;/button&gt; `).join('')} &lt;/div&gt; `; document.getElementById('quiz-progress').style.width = `
+
+{((currentQ + 1) / questions.length) * 100}%`;
+answered = false;
+}
+
+function selectAnswer(idx) {
+if (answered) return;
+answered = true;
+const correct = questions[currentQ].answer;
+const el = document.getElementById(opt-${idx}); const correctEl = document.getElementById(opt-${correct});
+
+if (idx === correct) {
+score++;
+el.classList.remove('border-gray-100', 'bg-gray-50');
+el.classList.add('border-emerald-400', 'bg-emerald-50', 'text-emerald-800');
+} else {
+el.classList.remove('border-gray-100', 'bg-gray-50');
+el.classList.add('border-red-400', 'bg-red-50', 'text-red-800');
+correctEl.classList.remove('border-gray-100', 'bg-gray-50');
+correctEl.classList.add('border-emerald-400', 'bg-emerald-50', 'text-emerald-800');
+}
+
+document.getElementById('quiz-score').textContent = Skor: ${score}/${questions.length};
+setTimeout(() => { currentQ++; renderQuiz(); }, 1200);
+}
+
+function showResult() {
+document.getElementById('quiz-container').classList.add('hidden');
+const resultDiv = document.getElementById('quiz-result');
+resultDiv.classList.remove('hidden');
+
+const pct = (score / questions.length) * 100;
+let icon, text, detail;
+if (pct === 100) { icon = '🏆'; text = 'Sempurna!'; detail = 'MasyaAllah, kamu menguasai materi ini dengan baik!'; }
+else if (pct >= 60) { icon = '⭐'; text = 'Bagus!'; detail = 'Terus tingkatkan pemahamanmu tentang Al-Quran.'; }
+else { icon = '💪'; text = 'Semangat!'; detail = 'Baca kembali materinya dan coba lagi ya.'; }
+
+document.getElementById('result-icon').textContent = icon;
+document.getElementById('result-text').textContent = text;
+document.getElementById('result-detail').textContent = detail;
+}
+
+function resetQuiz() {
+currentQ = 0; score = 0;
+document.getElementById('quiz-score').textContent = 'Skor: 0/5';
+document.getElementById('quiz-container').classList.remove('hidden');
+document.getElementById('quiz-result').classList.add('hidden');
+renderQuiz();
+}
+
+// Tab navigation
+function showTab(tab) {
+['ayat','tafsir','hikmah','quiz'].forEach(t => {
+document.getElementById(section-${t}).classList.add('hidden'); document.getElementById(tab-${t}).className = 'tab-inactive px-4 py-2 rounded-full text-sm font-bold transition-all';
+});
+document.getElementById(section-${tab}).classList.remove('hidden'); document.getElementById(section-${tab}).classList.add('fade-in');
+document.getElementById(tab-${tab}`).className = 'tab-active px-4 py-2 rounded-full text-sm font-bold transition-all';
+if (tab === 'quiz' && currentQ === 0 && score === 0) renderQuiz();
+}
+
+// Element SDK
+const defaultConfig = {
+main_title: 'Surah Al-Mujadilah Ayat 11',
+subtitle: 'Keutamaan Ilmu & Derajat Orang Beriman',
+background_color: '#f0fdfa',
+surface_color: '#ffffff',
+text_color: '#1f2937',
+primary_action: '#0d9488',
+secondary_action: '#065f46',
+font_family: 'Nunito',
+font_size: 16
+};
+
+async function onConfigChange(config) {
+const title = config.main_title || defaultConfig.main_title;
+const sub = config.subtitle || defaultConfig.subtitle;
+const font = config.font_family || defaultConfig.font_family;
+const size = config.font_size || defaultConfig.font_size;
+const bg = config.background_color || defaultConfig.background_color;
+const surface = config.surface_color || defaultConfig.surface_color;
+const text = config.text_color || defaultConfig.text_color;
+const primary = config.primary_action || defaultConfig.primary_action;
+const secondary = config.secondary_action || defaultConfig.secondary_action;
+
+document.getElementById('main-title').textContent = title;
+document.getElementById('subtitle').textContent = sub;
+document.getElementById('app').style.fontFamily = ``${font}, sans-serif; document.getElementById('app').style.fontSize =${size}px;
+
+document.querySelectorAll('.card-glow').forEach(el => el.style.backgroundColor = surface);
+document.getElementById('main-title').style.color = text;
+
+document.querySelectorAll('.tab-active').forEach(el => {
+el.style.background = linear-gradient(135deg,${primary}, ${secondary});
+});
+}
+
+function mapToCapabilities(config) {
+return {
+recolorables: [
+{ get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+{ get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+{ get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+{ get: () => config.primary_action || defaultConfig.primary_action, set: (v) => { config.primary_action = v; window.elementSdk.setConfig({ primary_action: v }); } },
+{ get: () => config.secondary_action || defaultConfig.secondary_action, set: (v) => { config.secondary_action = v; window.elementSdk.setConfig({ secondary_action: v }); } }
+ ],
+borderables: [],
+fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+};
+}
+
+function mapToEditPanelValues(config) {
+return new Map([
+["main_title", config.main_title || defaultConfig.main_title],
+["subtitle", config.subtitle || defaultConfig.subtitle]
+]);
+}
+
+window.elementSdk.init({ defaultConfig, onConfigChange, mapToCapabilities, mapToEditPanelValues });
+
+// Init
+renderQuiz();
+lucide.createIcons();
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF`$cv$params={r:'9f84942c81827975',t:'MTc3ODIwMjU2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
